@@ -1,0 +1,25 @@
+﻿# Node.js
+**/node_modules/
+**/dist/
+
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Application settings
+**/appsettings*.json
+
+# Uploaded images
+**/wwwroot/images/products/*
+!**/wwwroot/images/products/.gitkeep
+
+# Logs
+*.log
